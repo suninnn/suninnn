@@ -5,17 +5,16 @@
 
 # Hi 👋 I'm Suning
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Data+Science+%7C+AI+%7C+Software+Engineering;Exploring+LLM+Systems+%26+AI+Infrastructure;Building+Customer-Facing+AI+Solutions\&center=true\&width=600)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=LLM+Inference+%26+Serving;ML+Infrastructure+%26+Systems;Production+AI+Agents;Open+to+2027+New+Grad+SWE+%2F+MLE+Roles&center=true&width=600)](https://git.io/typing-svg)
 
 </div>
 
 ### About Me
+- 🎓 M.S. Data Science @ UCLA ('27) · Graduate Student Researcher in ML Systems · Bay Area
+- 🤖 Working on **LLM inference & serving** and **production agent systems**
+- 📫 Open to **2027 New Grad SWE / MLE / ML Infra** roles · suningzhao1@gmail.com · [LinkedIn](https://linkedin.com/in/suning-z-220303261)
 
-* 🎓 UCLA Data Science graduate student | Class of 2027 | Based in the Bay Area
-* 🤖 Interested in AI/ML, LLM systems, and AI infrastructure
-* 💻 Working with Python, PyTorch, Java, JavaScript and TypeScript
-* 🌱 Building customer-facing AI in public
+### Open Source — [sgl-project/sglang-omni](https://github.com/sgl-project/sglang-omni)
 
 ### Tech Stack
-
-`Python` · `PyTorch` · `scikit-learn` · `Java` · `TypeScript` · `React` · `FastAPI` · `Spring Boot` · `SQL` · `Docker` · `AWS` · `Git`
+`Python` · `PyTorch` · `Java` · `Go` · `TypeScript` · `SQL` · `LangGraph` · `FastAPI` · `Spring Boot` · `Docker` · `AWS`
