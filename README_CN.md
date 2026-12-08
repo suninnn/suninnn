@@ -11,11 +11,17 @@
 
 ### 关于我
 
-- 🎓 加州大学洛杉矶分校数据科学研究生（2027年毕业）
-- 🤖 关注 AI/ML、LLM 系统和 AI 基础设施
-- 💻 使用 Java、JavaScript、TypeScript、Python 和 PyTorch
-- 🌱 构建面向客户的 AI 解决方案
+- 🎓 加州大学洛杉矶分校（UCLA）数据科学硕士在读，预计 2027 年毕业
 
+- 🤖 关注 AI/ML、LLM Agent、模型推理与 AI 基础设施
+
+- 💻 具备 Python、Java、TypeScript 等技术栈的全栈开发与 AI 工程实践经验
+
+- 🌱 致力于构建可靠、可落地的 AI 应用与面向客户的技术解决方案
+
+- 🔬 对 Agent 系统、模型评估、推理优化及多模态 AI 保持持续探索
+
+- 📫 主要申请 **2027 届软件工程师（SWE）/ 机器学习工程师（MLE）/ 机器学习基础设施（ML Infra）** 岗位，欢迎联系！ suningzhao1@gmail.com · [LinkedIn](https://linkedin.com/in/suning-z-220303261)
 ### 技术栈
 
-`Python` · `PyTorch` · `scikit-learn` · `Java` · `TypeScript` · `React` · `FastAPI` · `Spring Boot` · `SQL` · `Docker` · `AWS` · `Git`
+`Python` · `PyTorch` · `Java` · `Go` · `TypeScript` · `SQL` · `LangGraph` · `FastAPI` · `Spring Boot` · `Docker` · `AWS`
