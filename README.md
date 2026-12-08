@@ -10,10 +10,12 @@
 </div>
 
 ### About Me
-- 🎓 M.S. Data Science @ UCLA ('27) · Graduate Student Researcher in ML Systems · Bay Area
-- 🤖 Working on **LLM inference & serving** and **production agent systems**
-- 📫 Open to **2027 New Grad SWE / MLE / ML Infra** roles · suningzhao1@gmail.com · [LinkedIn](https://linkedin.com/in/suning-z-220303261)
-
+- 🎓 M.S. in Data Science @ UCLA, expected graduation in 2027
+- 🤖 Interested in AI/ML, LLM agents, model inference, and AI infrastructure
+- 💻 Full-stack development and AI engineering experience with Python, Java, TypeScript, and related technologies
+- 🌱 Focused on building reliable, production-ready AI applications and customer-facing technical solutions
+- 🔬 Exploring agent systems, model evaluation, inference optimization, and multimodal AI
+- 📫 Primarily seeking **2027 New Grad SWE / MLE / ML Infrastructure** roles. Feel free to reach out! [suningzhao1@gmail.com](mailto:suningzhao1@gmail.com) · [LinkedIn](https://linkedin.com/in/suning-z-220303261)
 ### Open Source — [sgl-project/sglang-omni](https://github.com/sgl-project/sglang-omni)
 
 ### Tech Stack
